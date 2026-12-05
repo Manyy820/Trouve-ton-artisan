@@ -1,0 +1,29 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="pTxNVkdxiKKsbqWBwc9S">
+    <mxGraphModel dx="1954" dy="989" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="I976qADa9MbJ75XGwrFx-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;CATEGORIE&lt;/div&gt;&lt;div&gt;─────────────&lt;/div&gt;&lt;div&gt;&lt;u&gt;id_categorie (PK)&lt;/u&gt;&lt;/div&gt;&lt;div&gt;nom_categorie&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="206" x="354" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="I976qADa9MbJ75XGwrFx-22" edge="1" parent="1" source="I976qADa9MbJ75XGwrFx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="457" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I976qADa9MbJ75XGwrFx-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;div&gt;ARTISAN&lt;/div&gt;&lt;div&gt;─────────────&lt;/div&gt;&lt;div&gt;&lt;u&gt;id_artisan (PK)&lt;/u&gt;&lt;/div&gt;&lt;div&gt;nom_artisan&lt;/div&gt;&lt;div&gt;note&lt;/div&gt;&lt;div&gt;localisation&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;&lt;div&gt;email&lt;/div&gt;&lt;div&gt;site_web&lt;/div&gt;&lt;div&gt;image&lt;/div&gt;&lt;div&gt;artisan_du_mois&lt;/div&gt;&lt;div&gt;id_specialite (FK)&lt;/div&gt;&lt;/div&gt; " vertex="1">
+          <mxGeometry height="250" width="206" x="354" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="I976qADa9MbJ75XGwrFx-24" edge="1" parent="1" source="I976qADa9MbJ75XGwrFx-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="457" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I976qADa9MbJ75XGwrFx-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;div&gt;SPECIALITE&lt;/div&gt;&lt;div&gt;─────────────&lt;/div&gt;&lt;div&gt;&lt;u&gt;id_specialite (PK)&lt;/u&gt;&lt;/div&gt;&lt;div&gt;nom_specialite&lt;/div&gt;&lt;div&gt;id_categorie (FK)&lt;/div&gt;&lt;/div&gt; " vertex="1">
+          <mxGeometry height="110" width="206" x="354" y="340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

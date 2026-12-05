@@ -1,0 +1,540 @@
+@font-face {
+  font-family: 'Graphik';
+  src: local('Graphik Trial Regular'), local('Graphik Regular');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Graphik';
+  src: local('Graphik Trial Bold'), local('Graphik Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+// Charte graphique - Trouve ton artisan !
+
+$primary: #0074C7;
+$secondary: #00497C;
+$light: #F1F8FC;
+$dark: #384050;
+$danger: #CD2C2E;
+$success: #82B864;
+
+$font-family-sans-serif: 'Graphik', Arial, sans-serif;
+
+// Importation de Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+// Styles généraux
+body {
+  background-color: $light;
+  color: $dark;
+  margin: 0;
+}
+
+// Logo du header
+.header-logo {
+  width: 200px;
+  height: 70px;
+  object-fit: cover;
+}
+
+@media (min-width: 992px) {
+  .header-logo {
+    width: 240px;
+    height: 90px;
+  }
+}
+
+// Typographie des titres
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: $dark;
+}
+
+// Page d'accueil - Les quatre étapes
+.home-steps h1 {
+  font-size: 22px;
+}
+
+.steps-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.steps-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  min-height: 70px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: $primary;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+// Titre des artisans du mois
+.home-section-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+// Cartes artisans
+.artisan-card {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.artisan-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.artisan-card .card-body {
+  padding: 18px;
+}
+
+.artisan-card .card-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.artisan-card .card-title a {
+  color: $dark;
+}
+
+.artisan-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.artisan-stars {
+  position: relative;
+  display: inline-block;
+  font-size: 20px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.stars-empty {
+  color: #d1d5db;
+}
+
+.stars-filled {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: $primary;
+}
+
+.artisan-note {
+  font-size: 14px;
+}
+
+.artisan-specialite {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.artisan-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.artisan-location svg {
+  color: $primary;
+  flex-shrink: 0;
+}
+
+// Fiche individuelle artisan
+.artisan-detail {
+  max-width: 900px;
+}
+
+.artisan-detail-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.artisan-detail-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.artisan-about h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.artisan-about p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .artisan-detail-title {
+    font-size: 30px;
+  }
+
+  .artisan-detail-image {
+    height: 300px;
+  }
+
+  .artisan-about p {
+    font-size: 16px;
+  }
+}
+
+// Formulaire de contact
+.contact-section h2 {
+  font-size: 22px;
+}
+
+.contact-section .form-label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.contact-section .form-control {
+  border: 1px solid $dark;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #ffffff;
+}
+
+.contact-section textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-section button[type="submit"] {
+  width: 100%;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 700;
+}
+
+// Footer
+.site-footer h2 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.site-footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  text-decoration: underline;
+}
+
+.site-footer li {
+  margin-bottom: 6px;
+}
+
+.site-footer address {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.site-footer nav {
+  font-size: 14px;
+}
+
+.footer-contact {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+// Footer tablette et desktop
+@media (min-width: 768px) {
+  .footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-contact {
+    border-top: none;
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+// Page 404
+.notfound-page {
+  padding-top: 40px;
+  padding-bottom: 48px;
+}
+
+.notfound-code {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: $secondary;
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.notfound-page h1 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.notfound-page p {
+  max-width: 320px;
+  margin: 0 auto 32px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.notfound-button {
+  width: 100%;
+  max-width: 250px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+// Barre de recherche du header
+.header-search {
+  position: relative;
+  width: 100%;
+}
+
+.header-search .form-control {
+  height: 44px;
+  padding-right: 50px;
+  border: 1px solid $dark;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.header-search button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: $primary;
+  cursor: pointer;
+}
+
+.header-search button:hover {
+  color: $secondary;
+}
+
+.header-search button:focus-visible {
+  outline: 2px solid $primary;
+  outline-offset: -4px;
+}
+
+// Bouton hamburger
+.header-menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: $secondary;
+  cursor: pointer;
+}
+
+.header-menu-toggle:hover {
+  color: $primary;
+}
+
+.header-menu-toggle:focus-visible {
+  outline: 2px solid $primary;
+  outline-offset: 2px;
+}
+
+// Page d'accueil - Version tablette et desktop
+@media (min-width: 768px) {
+  .steps-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .steps-list li {
+    height: 100%;
+  }
+}
+
+// Page d'accueil - Version desktop
+@media (min-width: 992px) {
+  .steps-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .home-steps h1,
+  .home-section-title {
+    font-size: 30px;
+  }
+
+  .home-steps {
+    margin-bottom: 80px !important;
+  }
+}
+
+// Header - Version desktop
+@media (min-width: 992px) {
+  .header-layout {
+    display: grid;
+    grid-template-columns: 240px 1fr 280px;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .header-brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .header-layout nav {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0 !important;
+  }
+
+  .header-layout .nav {
+    justify-content: space-evenly;
+  }
+
+  .header-layout .nav-link {
+    color: $dark;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .header-layout .nav-link:hover {
+    color: $primary;
+  }
+
+  .header-search {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 0 !important;
+  }
+}
+
+// Séparation verticale du footer
+@media (min-width: 768px) {
+  .footer-content {
+    gap: 0;
+  }
+
+  .footer-legal {
+    padding-right: 40px;
+  }
+
+  .footer-contact {
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    padding-left: 40px;
+  }
+}
+
+@media (min-width: 992px) {
+  .footer-legal {
+    padding-left: 60px;
+  }
+
+  .footer-contact {
+    padding-left: 100px;
+  }
+}
+
+// Titre des pages catégories
+.category-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@media (min-width: 992px) {
+  .category-title {
+    font-size: 32px;
+  }
+}
+
+// Accessibilité - Lien d'évitement
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  padding: 12px 20px;
+  background-color: #00497C;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+
+  &:focus {
+    top: 16px;
+    color: #FFFFFF;
+    outline: 3px solid #384050;
+    outline-offset: 3px;
+  }
+}
+
+// Accessibilité - Contraste du message de confirmation
+.contact-section .alert-success {
+  background-color: #82B864;
+  color: #000000;
+  border-color: #384050;
+}
