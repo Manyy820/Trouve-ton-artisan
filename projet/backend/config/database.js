@@ -11,9 +11,15 @@ const sequelize = new Sequelize(
         port: Number(process.env.DB_PORT),
         dialect: 'mysql',
         logging: false,
-        dialectOptions: {
-            allowPublicKeyRetrieval: true
-        }
+        dialectOptions: process.env.DB_SSL === 'true'
+            ? {
+                ssl: {
+                    rejectUnauthorized: true
+                }
+            }
+            : {
+                allowPublicKeyRetrieval: true
+            }
     }
 );
 
