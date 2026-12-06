@@ -10,6 +10,10 @@ const artisanRoutes = require('./routes/artisanRoutes');
 const contactRoutes = require('./routes/contactRoutes');
 
 const app = express();
+// Configuration du proxy en production sur Render
+if (process.env.NODE_ENV === 'production') {
+    app.set('trust proxy', 1);
+}
 const PORT = process.env.PORT || 3000;
 
 // Limitation des requêtes générales
