@@ -22,3 +22,6 @@ dist-ssr/
 *.log
 .DS_Store
 Thumbs.db
+
+# Certificats de connexion locale
+/certificats/
