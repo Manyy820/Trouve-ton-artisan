@@ -245,10 +245,45 @@ Ces résultats correspondent aux tests effectués en environnement local. Ils ne
 - Les dépendances doivent faire l'objet d'une veille de sécurité régulière.
 - Les données pédagogiques et les ressources graphiques doivent être vérifiées avant toute diffusion publique définitive.
 
-## 11. Liens utiles
+## Liens du projet
 
-- [Maquettes Figma](https://www.figma.com/design/poLey6ifbn5AsvsOHvntVO/Trouve-ton-artisan---Maquette?node-id=10-44)
-- Application en ligne : lien à compléter après le déploiement.
+- Maquettes Figma : https://www.figma.com/design/poLey6ifbn5AsvsOHvntVO/Trouve-ton-artisan---Maquette
+- Dépôt GitHub : https://github.com/Manyy820/Trouve-ton-artisan
+- Site web : https://trouve-ton-artisan-web.onrender.com
+- API REST : https://trouve-ton-artisan-3jmh.onrender.com
+
+## Hébergement
+
+L'application est déployée en ligne avec les services suivants :
+
+- Frontend React/Vite : Render Static Site.
+- Backend Node.js/Express : Render Web Service.
+- Base de données : TiDB Cloud, compatible MySQL.
+- Communication frontend/backend sécurisée par HTTPS.
+- Connexion à la base de données sécurisée par TLS.
+- Accès réseau à la base de données restreint aux adresses IP autorisées.
+
+L'offre gratuite de Render peut entraîner un délai de
+réponse lors du premier accès après une période d'inactivité.
+
+## Limitation de l'envoi des emails en production
+
+Le formulaire de contact a été développé avec Nodemailer
+et testé avec succès en environnement local grâce à Ethereal.
+
+En production, la connexion SMTP échoue sur l'offre gratuite
+de Render avec une erreur ETIMEDOUT (CONNECT_TIMEOUT).
+
+Le formulaire affiche correctement un message d'erreur
+à l'utilisateur lorsque l'envoi échoue.
+
+Les captures des tests locaux et des journaux du serveur
+permettent de documenter cette limitation.
+
+Une évolution possible serait d'utiliser un service
+de messagerie reposant sur une API HTTPS.
+
+L'envoi des emails reste donc non opérationnel en production.
 
 ## 12. Crédits
 
